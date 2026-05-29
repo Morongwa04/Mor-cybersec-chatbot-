@@ -1,2 +1,5 @@
 # Mor-cybersec-chatbot-
 POE part2
+## features
+cyber security awareness
+chatbot response
