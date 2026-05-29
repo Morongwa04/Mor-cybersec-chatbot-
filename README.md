@@ -6,3 +6,6 @@ chatbot response
 
 ##features
 Chatbot responses
+
+##Author
+Angel Morongwa Mohlahlo
